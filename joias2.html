@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Clarice Semijoias — Semijoias que realçam sua beleza</title>
+    <meta name="description" content="Semijoias femininas delicadas, sofisticadas e feitas para mulheres elegantes. Pedidos pelo WhatsApp. Enviamos para todo Brasil.">
+    <meta property="og:title" content="Clarice Semijoias">
+    <meta property="og:description" content="Semijoias que realçam sua beleza. Peças delicadas e elegantes.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#E8D5B0',
+                            DEFAULT: '#C9A96E',
+                            dark: '#A07840'
+                        },
+                        cream: '#FAF7F2',
+                        nude: '#F0E8DC',
+                        beige: '#E8DECE',
+                        dark: '#1C1610',
+                        mid: '#6B5E52',
+                        light: '#A89B8E'
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Jost', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF7F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C9A96E;
+            border-radius: 4px;
+        }
+        
+        .marquee-track {
+            animation: marquee 30s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .floating-wpp {
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="bg-cream font-sans text-dark overflow-x-hidden antialiased">
+
+<!-- LOADING PRELOADER -->
+<div id="loading" class="fixed inset-0 bg-cream flex flex-col items-center justify-center z-[9999] transition-opacity duration-1000">
+    <div class="text-center">
+        <h1 class="font-serif text-3xl md:text-5xl font-light tracking-[0.2em] text-dark mb-4">CLARICE</h1>
+        <div class="h-[1px] w-48 bg-nude mx-auto relative overflow-hidden">
+            <div class="absolute h-full w-1/2 bg-gold left-0 animate-[shimmer_1.5s_infinite] progress-bar-fill"></div>
+        </div>
+        <p class="text-xs tracking-[0.3em] uppercase text-gold mt-4 font-light">Realçando sua Essência</p>
+    </div>
+</div>
+<script>
+    // Simple custom keyframe dynamic style injector for preloader shimmer
+    const style = document.createElement('style');
+    style.innerHTML = `
+        @keyframes shimmer {
+            0% { left: -50%; }
+            100% { left: 100%; }
+        }
+    `;
+    document.head.appendChild(style);
+</script>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/5577991060117" target="_blank" rel="noopener noreferrer" class="floating-wpp fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl z-40 transition-transform duration-300 hover:scale-110 flex items-center justify-center" aria-label="Fale Conosco pelo WhatsApp">
+    <i data-lucide="phone" class="w-6 h-6"></i>
+</a>
+
+<!-- MOBILE NAV OVERLAY -->
+<div class="fixed inset-0 bg-black/40 backdrop-blur-sm z-[150] opacity-0 pointer-events-none transition-all duration-300" id="mobNavBg" onclick="closeMob()"></div>
+<div class="fixed top-0 left-0 bottom-0 w-80 max-w-[85vw] bg-cream z-[151] -translate-x-full transition-transform duration-500 ease-in-out shadow-2xl flex flex-col p-8" id="mobNav">
+    <button class="self-end p-2 text-dark/70 hover:text-gold transition-colors" onclick="closeMob()" aria-label="Fechar menu">
+        <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <div class="flex flex-col gap-8 my-auto text-center">
+        <h2 class="font-serif text-3xl tracking-[0.15em] text-gold border-b border-gold/10 pb-4">CLARICE</h2>
+        <a href="#categorias" onclick="closeMob()" class="font-serif text-2xl font-light hover:text-gold tracking-wider transition-colors">Categorias</a>
+        <a href="#produtos" onclick="closeMob()" class="font-serif text-2xl font-light hover:text-gold tracking-wider transition-colors">Semijoias</a>
+        <a href="#sobre" onclick="closeMob()" class="font-serif text-2xl font-light hover:text-gold tracking-wider transition-colors">Nossa História</a>
+        <a href="#depoimentos" onclick="closeMob()" class="font-serif text-2xl font-light hover:text-gold tracking-wider transition-colors">Depoimentos</a>
+        <a href="#contato" onclick="closeMob()" class="font-serif text-2xl font-light hover:text-gold tracking-wider transition-colors">Contato</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-gold/15 text-center">
+        <a href="https://wa.me/5577991060117" target="_blank" class="inline-flex items-center gap-2 text-gold hover:text-gold-dark font-medium uppercase tracking-wider text-xs">
+            <i data-lucide="phone-call" class="w-4 h-4"></i> WhatsApp Vendas
+        </a>
+    </div>
+</div>
+
+<!-- SHOPPING CART PANEL -->
+<div class="fixed inset-0 bg-black/50 backdrop-blur-xs z-[200] opacity-0 pointer-events-none transition-opacity duration-300" id="cartBg" onclick="closeCart()"></div>
+<div class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white z-[201] translate-x-full transition-transform duration-500 ease-out shadow-2xl flex flex-col" id="cartSide">
+    <div class="p-6 border-b border-nude flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <i data-lucide="shopping-bag" class="text-gold w-5 h-5"></i>
+            <h2 class="font-serif text-2xl text-dark">Sua Sacola</h2>
+        </div>
+        <button class="text-dark/60 hover:text-gold transition-colors p-1" onclick="closeCart()" aria-label="Fechar carrinho">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+    </div>
+    
+    <div class="flex-1 overflow-y-auto p-6 space-y-4" id="cartBody">
+        <!-- Dyn contents -->
+    </div>
+    
+    <div class="p-6 border-t border-nude bg-cream" id="cartFt">
+        <div class="flex justify-between items-center mb-4">
+            <span class="text-xs uppercase tracking-widest text-mid font-medium">Subtotal</span>
+            <span class="font-serif text-2xl text-dark font-semibold" id="cartTot">R$ 0,00</span>
+        </div>
+        <p class="text-[11px] text-mid mb-6 text-center">Garantia total de banho inclusa em todas as peças.</p>
+        <button class="w-full bg-gold hover:bg-gold-dark text-white py-4 rounded-xs uppercase tracking-widest text-xs font-semibold shadow-lg hover:shadow-gold/20 transition-all duration-300 flex items-center justify-center gap-2" onclick="openCk()">
+            Próxima etapa <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+    </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[300] opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4" id="ckBg">
+    <div class="bg-white rounded-lg w-full max-w-lg max-h-[90vh] overflow-y-auto shadow-2xl scale-95 transition-transform duration-300" id="ckModal">
+        <div class="p-6 border-b border-nude flex justify-between items-center sticky top-0 bg-white z-10">
+            <h2 class="font-serif text-2xl text-dark">Informações de Entrega</h2>
+            <button class="text-dark/60 hover:text-gold p-1 transition-colors" onclick="closeCk()">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div class="p-6 space-y-6">
+            <!-- Delivery Info -->
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-mid font-medium mb-2" for="ckN">Nome Completo</label>
+                    <input id="ckN" placeholder="Ex: Maria Oliveira" type="text" class="w-full px-4 py-3 border border-nude rounded bg-cream focus:ring-1 focus:ring-gold focus:border-gold outline-none text-sm transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-mid font-medium mb-2" for="ckT">Celular / WhatsApp</label>
+                    <input id="ckT" placeholder="(77) 99999-9999" type="tel" oninput="maskPhone(this)" class="w-full px-4 py-3 border border-nude rounded bg-cream focus:ring-1 focus:ring-gold focus:border-gold outline-none text-sm transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-mid font-medium mb-2" for="ckA">Endereço Completo</label>
+                    <input id="ckA" placeholder="Rua, número, bairro, cidade - UF" type="text" class="w-full px-4 py-3 border border-nude rounded bg-cream focus:ring-1 focus:ring-gold focus:border-gold outline-none text-sm transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-mid font-medium mb-3">Método de Pagamento</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button type="button" class="p-3 border border-nude rounded text-center text-xs font-medium uppercase tracking-wider text-dark/80 bg-cream/50 transition-all hover:bg-cream" id="pay-Pix" onclick="selPay('Pix')">
+                            Pix
+                        </button>
+                        <button type="button" class="p-3 border border-nude rounded text-center text-xs font-medium uppercase tracking-wider text-dark/80 bg-cream/50 transition-all hover:bg-cream" id="pay-Cartão" onclick="selPay('Cartão')">
+                            Cartão
+                        </button>
+                        <button type="button" class="p-3 border border-nude rounded text-center text-xs font-medium uppercase tracking-wider text-dark/80 bg-cream/50 transition-all hover:bg-cream" id="pay-Boleto" onclick="selPay('Boleto')">
+                            Boleto
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="p-5 bg-cream/60 rounded-lg space-y-3">
+                <span class="text-xs font-semibold uppercase tracking-widest text-mid">Resumo do Pedido</span>
+                <div id="sumItems" class="space-y-2 text-sm text-mid border-b border-nude pb-3">
+                    <!-- Dyn Summary -->
+                </div>
+                <div class="flex justify-between items-center pt-2">
+                    <span class="text-sm font-semibold uppercase tracking-widest text-dark">Total</span>
+                    <span class="font-serif text-xl font-bold text-gold-dark" id="sumTot">R$ 0,00</span>
+                </div>
+            </div>
+
+            <button class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white py-4 rounded uppercase tracking-wider text-xs font-bold transition-all shadow-lg hover:shadow-green-500/20 flex items-center justify-center gap-2" onclick="finalize()">
+                <i data-lucide="send" class="w-4 h-4"></i> Enviar Pedido via WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST ALERT SYSTEM -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-dark/95 text-cream py-3.5 px-6 rounded-lg shadow-2xl text-xs tracking-widest uppercase font-medium z-[1000] opacity-0 pointer-events-none transform translate-y-4 transition-all duration-300" id="toast"></div>
+
+<!-- HEADER / BAR -->
+<header id="hdr" class="fixed top-0 left-0 right-0 z-[100] py-4 bg-cream/95 backdrop-blur-md border-b border-gold/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="flex items-center justify-between gap-4">
+            
+            <!-- Branding Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 md:w-11 md:h-11 rounded-full overflow-hidden border border-gold/40 flex-shrink-0 bg-nude p-[1px] transition-transform duration-500 group-hover:rotate-12">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=100&h=100&fit=crop&crop=center" alt="Clarice Semijoias Logo" class="rounded-full" onerror="this.parentElement.innerHTML='<span class=\'font-serif text-xl text-gold flex items-center justify-center h-full bg-nude\'>C</span>'">
+                </div>
+                <div>
+                    <span class="block font-serif text-xl md:text-2xl font-light tracking-[0.2em] text-dark">CLARICE</span>
+                    <span class="block text-[8px] tracking-[0.3em] uppercase text-gold">Semijoias de Luxo</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#categorias" class="text-xs uppercase tracking-widest font-medium text-mid hover:text-gold transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[1px] after:bg-gold after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Categorias</a>
+                <a href="#produtos" class="text-xs uppercase tracking-widest font-medium text-mid hover:text-gold transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[1px] after:bg-gold after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Semijoias</a>
+                <a href="#sobre" class="text-xs uppercase tracking-widest font-medium text-mid hover:text-gold transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[1px] after:bg-gold after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Nossa História</a>
+                <a href="#depoimentos" class="text-xs uppercase tracking-widest font-medium text-mid hover:text-gold transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[1px] after:bg-gold after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Depoimentos</a>
+                <a href="#contato" class="text-xs uppercase tracking-widest font-medium text-mid hover:text-gold transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:right-0 after:h-[1px] after:bg-gold after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Contato</a>
+            </nav>
+
+            <!-- User Actions / Shopping Cart Trigger -->
+            <div class="flex items-center gap-4">
+                <button class="bg-transparent border border-gold/20 hover:border-gold px-4 py-2.5 rounded flex items-center gap-2.5 text-mid hover:text-gold text-xs uppercase tracking-widest font-medium transition-all duration-300" onclick="openCart()">
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i> 
+                    <span class="hidden sm:inline">Sacola</span>
+                    <span class="bg-gold text-white text-[9px] w-5 h-5 rounded-full flex items-center justify-center font-bold" id="cartCnt">0</span>
+                </button>
+                
+                <!-- Burger Icon -->
+                <button class="lg:hidden p-2 text-dark hover:text-gold transition-colors" onclick="openMob()" aria-label="Abrir menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- HERO BANNER -->
+<section class="min-h-screen flex items-center pt-24 pb-16 bg-gradient-to-tr from-cream via-nude to-beige/70 relative overflow-hidden">
+    <!-- Fine lines decoration -->
+    <div class="absolute inset-x-0 bottom-0 h-[1px] bg-gradient-to-r from-transparent via-gold/40 to-transparent"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text details -->
+        <div class="lg:col-span-6 space-y-6 text-left relative z-10">
+            <div class="inline-flex items-center gap-3 text-[10px] tracking-[0.4em] uppercase text-gold font-semibold">
+                <span class="w-6 h-[1px] bg-gold"></span> Coleção Premium 2026
+            </div>
+            <h1 class="font-serif text-5xl md:text-7xl font-light text-dark leading-[1.1] tracking-wide">
+                Semijoias que<br>
+                <span class="italic text-gold">realçam</span><br>
+                <strong>sua essência</strong>
+            </h1>
+            <p class="text-mid max-w-lg font-light text-sm md:text-base leading-relaxed">
+                Peças finas e sofisticadas banhadas a ouro 18k e ródio branco. Design contemporâneo criado especialmente para mulheres que trazem brilho por onde passam.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+                <a href="#produtos" class="bg-gold hover:bg-gold-dark text-white text-xs uppercase tracking-widest font-semibold py-4 px-8 rounded shadow-lg hover:shadow-gold/20 hover:-translate-y-0.5 transition-all duration-300">
+                    Comprar Agora
+                </a>
+                <a href="#categorias" class="border border-gold text-gold hover:bg-gold hover:text-white text-xs uppercase tracking-widest font-semibold py-4 px-8 rounded hover:-translate-y-0.5 transition-all duration-300">
+                    Ver Coleções
+                </a>
+            </div>
+            
+            <!-- Trust indicators -->
+            <div class="pt-8 border-t border-gold/15 flex flex-wrap gap-x-8 gap-y-4 text-xs font-light text-mid">
+                <div class="flex items-center gap-2">
+                    <span class="text-gold">★★★★★</span>
+                    <span>+2.400 clientes satisfeitas</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="truck" class="w-4 h-4 text-gold"></i>
+                    <span>Envio para todo o Brasil</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+                    <span>1 ano de garantia</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Premium Showcase Grid -->
+        <div class="lg:col-span-6 h-full min-h-[420px] md:min-h-[500px] relative">
+            <div class="grid grid-cols-12 gap-4 h-full">
+                <div class="col-span-7 rounded overflow-hidden shadow-2xl group relative h-[380px] md:h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=900&fit=crop&crop=center" alt="Semijoia elegante colar dourado" class="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/30 via-transparent to-transparent"></div>
+                </div>
+                <div class="col-span-5 flex flex-col gap-4 justify-between">
+                    <div class="rounded overflow-hidden shadow-xl group relative h-[180px] md:h-[215px]">
+                        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&h=450&fit=crop&crop=center" alt="Brincos dourados delicados" class="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/30 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="rounded overflow-hidden shadow-xl group relative h-[180px] md:h-[215px]">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=450&fit=crop&crop=center" alt="Anel semijoia premium" class="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/30 via-transparent to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INFINITE TEXT SCROLLER -->
+<div class="bg-dark py-4 overflow-hidden border-y border-gold/35">
+    <div class="flex whitespace-nowrap marquee-track">
+        <!-- Set 1 -->
+        <div class="flex items-center gap-12 px-6 text-[10px] tracking-[0.3em] text-gold-light uppercase font-medium">
+            <span>✦ Banho a Ouro 18k & Ródio</span>
+            <span>✦ Entrega segura em todo Brasil</span>
+            <span>✦ Garantia de 1 ano</span>
+            <span>✦ Embalagem de luxo para presente</span>
+            <span>✦ Atendimento personalizado</span>
+            <span>✦ Confeccionado por @sheila_novais36</span>
+        </div>
+        <!-- Set 2 -->
+        <div class="flex items-center gap-12 px-6 text-[10px] tracking-[0.3em] text-gold-light uppercase font-medium">
+            <span>✦ Banho a Ouro 18k & Ródio</span>
+            <span>✦ Entrega segura em todo Brasil</span>
+            <span>✦ Garantia de 1 ano</span>
+            <span>✦ Embalagem de luxo para presente</span>
+            <span>✦ Atendimento personalizado</span>
+            <span>✦ Confeccionado por @sheila_novais36</span>
+        </div>
+    </div>
+</div>
+
+<!-- CATEGORIES SECTION -->
+<section class="py-24 bg-white" id="categorias">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 text-center">
+        <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block mb-3">Coleções</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-dark mb-4">Escolha por Categoria</h2>
+        <div class="w-12 h-[1px] bg-gold mx-auto mb-16"></div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            
+            <!-- Category Box 1 -->
+            <div onclick="filterCategory('Colares')" class="relative overflow-hidden cursor-pointer rounded aspect-[3/4] bg-nude group hover:shadow-2xl transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&fit=crop&crop=center" alt="Colares" class="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/10 to-transparent"></div>
+                <div class="absolute bottom-0 inset-x-0 p-6 text-left">
+                    <h3 class="font-serif text-xl md:text-2xl text-white font-light tracking-wider">Colares</h3>
+                    <p class="text-[10px] uppercase text-gold-light tracking-widest mt-1">Explorar Peças</p>
+                </div>
+                <div class="absolute top-4 right-4 w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white opacity-0 transform scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100">
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- Category Box 2 -->
+            <div onclick="filterCategory('Brincos')" class="relative overflow-hidden cursor-pointer rounded aspect-[3/4] bg-nude group hover:shadow-2xl transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&fit=crop&crop=center" alt="Brincos" class="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/10 to-transparent"></div>
+                <div class="absolute bottom-0 inset-x-0 p-6 text-left">
+                    <h3 class="font-serif text-xl md:text-2xl text-white font-light tracking-wider">Brincos</h3>
+                    <p class="text-[10px] uppercase text-gold-light tracking-widest mt-1">Explorar Peças</p>
+                </div>
+                <div class="absolute top-4 right-4 w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white opacity-0 transform scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100">
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- Category Box 3 -->
+            <div onclick="filterCategory('Anéis')" class="relative overflow-hidden cursor-pointer rounded aspect-[3/4] bg-nude group hover:shadow-2xl transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&fit=crop&crop=center" alt="Anéis" class="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/10 to-transparent"></div>
+                <div class="absolute bottom-0 inset-x-0 p-6 text-left">
+                    <h3 class="font-serif text-xl md:text-2xl text-white font-light tracking-wider">Anéis</h3>
+                    <p class="text-[10px] uppercase text-gold-light tracking-widest mt-1">Explorar Peças</p>
+                </div>
+                <div class="absolute top-4 right-4 w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white opacity-0 transform scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100">
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- Category Box 4 -->
+            <div onclick="filterCategory('Pulseiras')" class="relative overflow-hidden cursor-pointer rounded aspect-[3/4] bg-nude group hover:shadow-2xl transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&fit=crop&crop=center" alt="Pulseiras" class="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/10 to-transparent"></div>
+                <div class="absolute bottom-0 inset-x-0 p-6 text-left">
+                    <h3 class="font-serif text-xl md:text-2xl text-white font-light tracking-wider">Pulseiras</h3>
+                    <p class="text-[10px] uppercase text-gold-light tracking-widest mt-1">Explorar Peças</p>
+                </div>
+                <div class="absolute top-4 right-4 w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white opacity-0 transform scale-75 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100">
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS SHOWCASE -->
+<section class="py-24 bg-cream" id="produtos">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="text-center mb-16">
+            <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block mb-3">Vitrine Exclusiva</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light text-dark mb-4">Joias Selecionadas</h2>
+            <div class="w-12 h-[1px] bg-gold mx-auto mb-8"></div>
+            
+            <!-- Filter, Search and Sort Panel -->
+            <div class="flex flex-col lg:flex-row gap-6 justify-between items-center bg-white p-5 rounded-lg shadow-sm border border-nude/40">
+                <!-- Filters -->
+                <div class="flex flex-wrap gap-2" id="filterButtons">
+                    <button onclick="filterCategory('Todos')" class="px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border bg-gold text-white border-gold" id="btn-cat-Todos">Todos</button>
+                    <button onclick="filterCategory('Colares')" class="px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border border-nude/60 text-mid hover:border-gold hover:text-gold" id="btn-cat-Colares">Colares</button>
+                    <button onclick="filterCategory('Brincos')" class="px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border border-nude/60 text-mid hover:border-gold hover:text-gold" id="btn-cat-Brincos">Brincos</button>
+                    <button onclick="filterCategory('Anéis')" class="px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border border-nude/60 text-mid hover:border-gold hover:text-gold" id="btn-cat-Anéis">Anéis</button>
+                    <button onclick="filterCategory('Pulseiras')" class="px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border border-nude/60 text-mid hover:border-gold hover:text-gold" id="btn-cat-Pulseiras">Pulseiras</button>
+                </div>
+                
+                <!-- Search & Sort -->
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                    <!-- Search Input -->
+                    <div class="relative flex-1 sm:w-64">
+                        <input type="text" id="searchInput" placeholder="Pesquisar peça..." oninput="handleSearch()" class="w-full pl-10 pr-4 py-2.5 border border-nude/60 rounded text-sm bg-cream focus:ring-1 focus:ring-gold focus:border-gold outline-none">
+                        <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-mid/60"></i>
+                    </div>
+                    <!-- Sort Selection -->
+                    <select id="sortSelect" onchange="handleSort()" class="px-4 py-2.5 border border-nude/60 rounded text-sm bg-cream text-mid font-medium focus:ring-1 focus:ring-gold outline-none">
+                        <option value="default">Relevância</option>
+                        <option value="price-asc">Menor Preço</option>
+                        <option value="price-desc">Maior Preço</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Grid Dynamic Target -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Dynamic Injection -->
+        </div>
+    </div>
+</section>
+
+<!-- QUICK VIEW MODAL -->
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[400] opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4" id="quickViewBg" onclick="closeQuickView()">
+    <div class="bg-white rounded-lg w-full max-w-3xl overflow-hidden shadow-2xl scale-95 transition-transform duration-300 flex flex-col md:flex-row" id="quickViewModal" onclick="event.stopPropagation()">
+        <!-- Product Image Preview -->
+        <div class="md:w-1/2 aspect-square md:aspect-auto h-[320px] md:h-auto bg-cream relative">
+            <img id="qvImg" src="" alt="Produto" class="w-full h-full object-cover">
+            <div id="qvBadge" class="absolute top-4 left-4 bg-gold text-white text-[9px] uppercase tracking-widest px-3 py-1.5 font-bold rounded"></div>
+        </div>
+        <!-- Product Info Area -->
+        <div class="md:w-1/2 p-8 flex flex-col justify-between">
+            <button class="absolute top-4 right-4 text-dark/60 hover:text-gold p-1 transition-colors" onclick="closeQuickView()">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="space-y-4">
+                <span id="qvCategory" class="text-[10px] uppercase tracking-widest text-gold font-bold">Categoria</span>
+                <h3 id="qvName" class="font-serif text-3xl text-dark">Nome do Produto</h3>
+                
+                <div class="flex items-center gap-2">
+                    <span class="text-gold text-sm">★★★★★</span>
+                    <span class="text-xs text-mid">(Avaliações)</span>
+                </div>
+                
+                <p id="qvDesc" class="text-sm text-mid leading-relaxed">Descrição detalhada da peça e especificações adicionais de luxo.</p>
+                
+                <div class="flex items-baseline gap-3 pt-2">
+                    <span id="qvPrice" class="font-serif text-2xl text-dark font-semibold">R$ 0,00</span>
+                    <span id="qvOldPrice" class="text-sm text-light line-through">R$ 0,00</span>
+                </div>
+            </div>
+            
+            <div class="space-y-3 pt-6 border-t border-nude mt-6">
+                <button id="qvAddBtn" class="w-full bg-gold hover:bg-gold-dark text-white py-3.5 rounded text-xs uppercase tracking-widest font-semibold shadow transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i> Adicionar à Sacola
+                </button>
+                <button id="qvWppBtn" class="w-full border border-[#25D366] text-[#1a9e4b] hover:bg-[#25D366] hover:text-white py-3 rounded text-xs uppercase tracking-widest font-semibold transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i> Comprar via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="py-24 bg-white" id="sobre">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <!-- Collage Section -->
+            <div class="lg:col-span-6 grid grid-cols-12 gap-4">
+                <div class="col-span-8 overflow-hidden rounded shadow-xl group">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&auto=format&fit=crop&q=80" alt="Processo de design semijoias" class="w-full h-[320px] object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                </div>
+                <div class="col-span-4 overflow-hidden rounded shadow-xl group self-end">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&auto=format&fit=crop&q=80" alt="Brincos de alta qualidade" class="w-full h-[180px] object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                </div>
+                <div class="col-span-4 overflow-hidden rounded shadow-xl group">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&auto=format&fit=crop&q=80" alt="Joalheria Premium" class="w-full h-[180px] object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                </div>
+                <div class="col-span-8 overflow-hidden rounded shadow-xl group">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&auto=format&fit=crop&q=80" alt="Anéis de luxo" class="w-full h-[220px] object-cover transition-transform duration-[1.2s] group-hover:scale-105">
+                </div>
+            </div>
+
+            <!-- Content details -->
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block">Nossa Essência</span>
+                <h2 class="font-serif text-3xl md:text-5xl font-light text-dark leading-tight">Brilho que Conta Histórias</h2>
+                <div class="w-12 h-[1px] bg-gold mb-6"></div>
+                
+                <p class="text-mid leading-relaxed font-light">
+                    Nascida do desejo de celebrar a feminilidade e a elegância atemporal, a <strong>Clarice Semijoias</strong> desenvolve peças que conectam autoconfiança e sofisticação. Cada criação é banhada com tecnologia de ponta em ouro de alta qualidade (18k), garantindo uma durabilidade e acabamento impecáveis.
+                </p>
+                <p class="text-mid leading-relaxed font-light">
+                    Mais que acessórios, nossas peças são formas de autoexpressão. De brincos minimalistas para o dia a dia a colares impactantes para momentos inesquecíveis, cuidamos de cada etapa do processo — desde a curadoria refinada até a entrega premium — para que sua experiência seja mágica.
+                </p>
+                
+                <div class="pt-6">
+                    <a href="#produtos" class="inline-flex items-center gap-3 text-xs uppercase tracking-widest font-bold text-gold hover:text-gold-dark transition-colors group">
+                        Ver Coleções Disponíveis
+                        <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- QUALITY & BRAND STATS -->
+<section class="py-24 bg-dark text-white relative overflow-hidden">
+    <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-gold/40 to-transparent"></div>
+    <div class="absolute inset-x-0 bottom-0 h-[1px] bg-gradient-to-r from-transparent via-gold/40 to-transparent"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            
+            <div class="space-y-3">
+                <div class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center mx-auto text-gold mb-2">
+                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif text-lg text-gold-light">Banho Premium</h3>
+                <p class="text-[11px] text-white/50 leading-relaxed font-light">Peças hipoalergênicas banhadas a Ouro 18k e Ródio.</p>
+            </div>
+
+            <div class="space-y-3">
+                <div class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center mx-auto text-gold mb-2">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif text-lg text-gold-light">Garantia</h3>
+                <p class="text-[11px] text-white/50 leading-relaxed font-light">Acompanha certificado com 1 ano de garantia total.</p>
+            </div>
+
+            <div class="space-y-3">
+                <div class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center mx-auto text-gold mb-2">
+                    <i data-lucide="gift" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif text-lg text-gold-light">Presente Perfeito</h3>
+                <p class="text-[11px] text-white/50 leading-relaxed font-light">Embalagem exclusiva de veludo luxo em todas as compras.</p>
+            </div>
+
+            <div class="space-y-3">
+                <div class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center mx-auto text-gold mb-2">
+                    <i data-lucide="truck" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif text-lg text-gold-light">Envio Seguro</h3>
+                <p class="text-[11px] text-white/50 leading-relaxed font-light">Entrega expressa rastreada com embalagem reforçada.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CLIENT TESTIMONIALS -->
+<section class="py-24 bg-nude" id="depoimentos">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 text-center">
+        <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block mb-3">Feedback Real</span>
+        <h2 class="font-serif text-3xl md:text-5xl font-light text-dark mb-4">Relatos de Nossas Clientes</h2>
+        <div class="w-12 h-[1px] bg-gold mx-auto mb-16"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+            
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-gold/5 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-gold text-sm tracking-widest mb-4">★★★★★</div>
+                    <p class="font-serif text-lg text-mid italic leading-relaxed font-light mb-6">
+                        "Estou encantada com a qualidade das semijoias. O colar e o brinco que comprei têm um brilho incrível, parece ouro puro. Além disso, a embalagem é maravilhosa e o cheirinho é perfeito!"
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 border-t border-nude/60 pt-4">
+                    <div class="w-10 h-10 rounded-full bg-gold/10 text-gold-dark flex items-center justify-center font-serif text-lg font-bold">
+                        AM
+                    </div>
+                    <div>
+                        <span class="block text-xs font-semibold uppercase tracking-wider text-dark">Amanda Mendes</span>
+                        <span class="block text-[10px] text-light">Salvador — BA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-gold/5 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-gold text-sm tracking-widest mb-4">★★★★★</div>
+                    <p class="font-serif text-lg text-mid italic leading-relaxed font-light mb-6">
+                        "O atendimento pelo WhatsApp foi espetacular! Me ajudaram a escolher o conjunto ideal para o meu casamento civil. Entrega rápida e produto impecável. Super indico!"
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 border-t border-nude/60 pt-4">
+                    <div class="w-10 h-10 rounded-full bg-gold/10 text-gold-dark flex items-center justify-center font-serif text-lg font-bold">
+                        BC
+                    </div>
+                    <div>
+                        <span class="block text-xs font-semibold uppercase tracking-wider text-dark">Beatriz Costa</span>
+                        <span class="block text-[10px] text-light">Vitória da Conquista — BA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-gold/5 relative flex flex-col justify-between">
+                <div>
+                    <div class="text-gold text-sm tracking-widest mb-4">★★★★★</div>
+                    <p class="font-serif text-lg text-mid italic leading-relaxed font-light mb-6">
+                        "Já uso as peças da Clarice há mais de 1 ano e o banho continua perfeito, sem manchas e brilhando muito. Qualidade excelente mesmo para quem tem alergia."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 border-t border-nude/60 pt-4">
+                    <div class="w-10 h-10 rounded-full bg-gold/10 text-gold-dark flex items-center justify-center font-serif text-lg font-bold">
+                        JS
+                    </div>
+                    <div>
+                        <span class="block text-xs font-semibold uppercase tracking-wider text-dark">Juliana Souza</span>
+                        <span class="block text-[10px] text-light">Guanambi — BA</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INSTAGRAM INTEGRATION mockup -->
+<section class="py-24 bg-cream" id="contato">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="text-center mb-16">
+            <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block mb-3">Instagram</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light text-dark mb-4">Siga Nosso Perfil</h2>
+            <a href="https://instagram.com" target="_blank" class="text-xs uppercase tracking-widest font-semibold text-gold hover:underline">@sheila_novais36</a>
+            <div class="w-12 h-[1px] bg-gold mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-3">
+            <!-- Feed 1 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+            <!-- Feed 2 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+            <!-- Feed 3 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+            <!-- Feed 4 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+            <!-- Feed 5 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+            <!-- Feed 6 -->
+            <a href="https://instagram.com" target="_blank" class="relative group overflow-hidden aspect-square rounded shadow-sm">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&fit=crop" alt="Foto do feed" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gold/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                    <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="py-24 bg-white border-t border-nude">
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <span class="text-[10px] tracking-[0.4em] uppercase text-gold font-bold block mb-3">Dúvidas Frequentes</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light text-dark">Principais Perguntas</h2>
+            <div class="w-12 h-[1px] bg-gold mx-auto mt-4"></div>
+        </div>
+
+        <div class="space-y-4">
+            <!-- Accordion 1 -->
+            <div class="border border-nude rounded-lg overflow-hidden">
+                <button onclick="toggleFaq(1)" class="w-full p-5 flex items-center justify-between text-left font-serif text-lg font-medium text-dark hover:text-gold transition-colors focus:outline-none">
+                    <span>Quais são os materiais usados nas peças?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300" id="faq-icon-1"></i>
+                </button>
+                <div id="faq-content-1" class="hidden px-5 pb-5 text-sm text-mid leading-relaxed">
+                    Nossas peças recebem camadas espessas de ouro 18k ou ródio branco. O processo inclui verniz de proteção de alta tecnologia alemã, garantindo altíssima durabilidade e brilho de joia maciça. Todas as peças são totalmente hipoalergênicas (livres de níquel).
+                </div>
+            </div>
+
+            <!-- Accordion 2 -->
+            <div class="border border-nude rounded-lg overflow-hidden">
+                <button onclick="toggleFaq(2)" class="w-full p-5 flex items-center justify-between text-left font-serif text-lg font-medium text-dark hover:text-gold transition-colors focus:outline-none">
+                    <span>Como funciona a garantia?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300" id="faq-icon-2"></i>
+                </button>
+                <div id="faq-content-2" class="hidden px-5 pb-5 text-sm text-mid leading-relaxed">
+                    Oferecemos garantia de 1 ano no banho de ouro de todas as nossas semijoias. Junto com a sua compra, enviamos um certificado físico de autenticidade e instruções detalhadas de conservação para manter sua joia impecável.
+                </div>
+            </div>
+
+            <!-- Accordion 3 -->
+            <div class="border border-nude rounded-lg overflow-hidden">
+                <button onclick="toggleFaq(3)" class="w-full p-5 flex items-center justify-between text-left font-serif text-lg font-medium text-dark hover:text-gold transition-colors focus:outline-none">
+                    <span>Qual o prazo de envio e formas de pagamento?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300" id="faq-icon-3"></i>
+                </button>
+                <div id="faq-content-3" class="hidden px-5 pb-5 text-sm text-mid leading-relaxed">
+                    Enviamos em até 24 horas úteis após confirmação do pedido. Aceitamos Pix, Cartão de Crédito e Boleto Bancário. Após fechar seu pedido na sacola, você será direcionada para finalizar de forma segura no nosso canal oficial de atendimento do WhatsApp.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-20 pb-8 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-white/5">
+            
+            <!-- Company profile -->
+            <div class="md:col-span-4 space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full border border-gold/40 flex-shrink-0 bg-nude/10 p-[1px]">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=100&h=100&fit=crop&crop=center" alt="Clarice Semijoias Logo" class="rounded-full">
+                    </div>
+                    <div>
+                        <span class="block font-serif text-2xl tracking-widest text-gold-light">CLARICE</span>
+                        <span class="block text-[8px] tracking-[0.3em] uppercase text-gold">Semijoias</span>
+                    </div>
+                </div>
+                <p class="text-xs text-white/40 leading-relaxed font-light">
+                    Criada para acompanhar a rotina e os momentos marcantes de mulheres decididas e sofisticadas. Peças desenhadas com amor e finalizadas com ouro premium.
+                </p>
+                <div class="flex gap-3">
+                    <a href="https://instagram.com" target="_blank" class="w-10 h-10 rounded border border-white/10 flex items-center justify-center text-white/50 hover:text-gold hover:border-gold transition-colors">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="w-10 h-10 rounded border border-white/10 flex items-center justify-center text-white/50 hover:text-gold hover:border-gold transition-colors">
+                        <i data-lucide="facebook" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Navigation links -->
+            <div class="md:col-span-3 space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.2em] text-gold font-bold">Navegação</h4>
+                <ul class="space-y-3 text-xs text-white/45 font-light">
+                    <li><a href="#categorias" class="hover:text-gold transition-colors">Categorias de Joias</a></li>
+                    <li><a href="#produtos" class="hover:text-gold transition-colors">Nosso Catálogo</a></li>
+                    <li><a href="#sobre" class="hover:text-gold transition-colors">Nossa Filosofia</a></li>
+                    <li><a href="#depoimentos" class="hover:text-gold transition-colors">Avaliações de Clientes</a></li>
+                </ul>
+            </div>
+
+            <!-- Help and support links -->
+            <div class="md:col-span-2 space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.2em] text-gold font-bold">Ajuda</h4>
+                <ul class="space-y-3 text-xs text-white/45 font-light">
+                    <li><a href="#sobre" class="hover:text-gold transition-colors">Cuidados com a Peça</a></li>
+                    <li><a href="#produtos" class="hover:text-gold transition-colors">Certificado de Garantia</a></li>
+                    <li><a href="https://wa.me/5577991060117" class="hover:text-gold transition-colors">Fale Conosco</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="md:col-span-3 space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.2em] text-gold font-bold">Assine Novidades</h4>
+                <p class="text-xs text-white/40 leading-relaxed font-light">Deixe seu e-mail para receber ofertas exclusivas e lançamentos de novas coleções em primeira mão.</p>
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Seu e-mail..." class="bg-white/5 border border-white/10 rounded px-3 py-2 text-xs outline-none text-white focus:border-gold w-full">
+                    <button class="bg-gold text-white p-2.5 rounded hover:bg-gold-dark transition-colors" onclick="showToast('Obrigado! Cadastro realizado.')">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Foot Notes -->
+        <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-white/30 font-light">
+            <p>© 2026 Clarice Semijoias. Todos os direitos reservados. Design e desenvolvimento por @sheila_novais36</p>
+            <div class="flex gap-2">
+                <span class="bg-white/5 border border-white/5 px-2.5 py-1 rounded">Pix</span>
+                <span class="bg-white/5 border border-white/5 px-2.5 py-1 rounded">Cartão</span>
+                <span class="bg-white/5 border border-white/5 px-2.5 py-1 rounded">Boleto</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // PRODUCT DATA REPOSITORY
+    const PRODUCTS = [
+        {
+            id: 1,
+            name: "Colar Veneziana Pingente Gota Morganita",
+            category: "Colares",
+            price: 189.90,
+            oldPrice: 249.00,
+            image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&auto=format&fit=crop&q=80",
+            badge: "Lançamento",
+            desc: "Corrente veneziana banhada a ouro 18k com acabamento de alta joalheria. Pingente pedra morganita lapidada em formato de gota, envolvida em microzircônias cristalinas para realçar a luminosidade."
+        },
+        {
+            id: 2,
+            name: "Brincos Argola Cravejados Zircônia",
+            category: "Brincos",
+            price: 129.90,
+            oldPrice: 179.90,
+            image: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&auto=format&fit=crop&q=80",
+            badge: "Mais Vendido",
+            desc: "Argolas clássicas banhadas a Ouro 18k com fecho italiano invisível. Cravejada internamente e externamente por zircônias de corte brilhante. Um modelo que transita perfeitamente do dia para a noite."
+        },
+        {
+            id: 3,
+            name: "Anel Solitário Cristal Esmeralda Fina",
+            category: "Anéis",
+            price: 149.90,
+            oldPrice: 199.00,
+            image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&auto=format&fit=crop&q=80",
+            badge: "Destaque",
+            desc: "Anel cravejado nas laterais com zircônias menores, trazendo ao centro uma imponente pedra de cristal lapidado na cor verde esmeralda. Banhado a ouro de 10 milésimos para brilho definitivo."
+        },
+        {
+            id: 4,
+            name: "Pulseira Rivieras Cravejada Dupla",
+            category: "Pulseiras",
+            price: 219.90,
+            oldPrice: 299.90,
+            image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&auto=format&fit=crop&q=80",
+            badge: "Novidade",
+            desc: "Clássico modelo Riviera com fileira dupla de zircônias baguetes brilhantes, fecho de segurança duplo contra queda. Ajustável para maior conforto de uso em qualquer pulso."
+        },
+        {
+            id: 5,
+            name: "Colar Gargantilha Choker Elos Redondos",
+            category: "Colares",
+            price: 159.90,
+            oldPrice: 210.00,
+            image: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&h=450&fit=crop&crop=center",
+            badge: "Trendy",
+            desc: "Choker moderna composta por elos redondos polidos de alto espelhamento, folheada a ouro 18k. Visual marcante que pode ser usado sozinho ou compondo mix com correntes longas."
+        },
+        {
+            id: 6,
+            name: "Brincos Ear Cuff Zircônia Degradê",
+            category: "Brincos",
+            price: 119.90,
+            oldPrice: 159.90,
+            image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&auto=format&fit=crop&q=80",
+            badge: "Elegante",
+            desc: "Brinco moderno estilo Ear Cuff cravejado de zircônias em tamanhos graduais ascendentes, moldando perfeitamente o contorno da orelha. Acompanha tarraxa de sustentação anatômica."
+        },
+        {
+            id: 7,
+            name: "Anel Orgânico Regulável Ondas Finas",
+            category: "Anéis",
+            price: 99.90,
+            oldPrice: 149.00,
+            image: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&auto=format&fit=crop&q=80",
+            badge: "Novidade",
+            desc: "Anel de design autoral orgânico com acabamento martelado liso e espelhado. Modelo ajustável que se adapta de forma ergonômica e elegante a qualquer dedo."
+        },
+        {
+            id: 8,
+            name: "Pulseira Regulável Olho Grego e Madrepérola",
+            category: "Pulseiras",
+            price: 139.90,
+            oldPrice: 189.00,
+            image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&auto=format&fit=crop&q=80",
+            badge: "Proteção",
+            desc: "Charmosa pulseira de corrente com regulagem em silicone, pingente de olho grego esculpido em madrepérola natural com contorno microcravejado. Uma peça que alia elegância e simbolismo."
+        }
+    ];
+
+    // APPLICATION STATE MANAGEMENT
+    let CART = JSON.parse(localStorage.getItem('clarice_cart_v2')) || [];
+    let activeCategory = 'Todos';
+    let searchQuery = '';
+    let sortOption = 'default';
+    let selectedPayment = 'Pix';
+
+    // INITIALIZATION & PRELOAD CLOSURE
+    window.addEventListener('load', () => {
+        // Stop loader overlay
+        const loader = document.getElementById('loading');
+        loader.classList.add('opacity-0');
+        setTimeout(() => loader.remove(), 1000);
+
+        // Header dynamic transparency adjustments
+        const header = document.getElementById('hdr');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/95', 'py-2.5', 'shadow-lg');
+                header.classList.remove('bg-cream/95', 'py-4');
+            } else {
+                header.classList.add('bg-cream/95', 'py-4');
+                header.classList.remove('bg-white/95', 'py-2.5', 'shadow-lg');
+            }
+        });
+
+        // Setup components render
+        renderProducts();
+        updateCart();
+        lucide.createIcons();
+    });
+
+    // CATEGORIES FILTER & DISPLAY LOGIC
+    function filterCategory(cat) {
+        activeCategory = cat;
+        
+        // Toggle buttons style
+        const buttons = document.querySelectorAll('#filterButtons button');
+        buttons.forEach(btn => {
+            if (btn.id === `btn-cat-${cat}`) {
+                btn.className = "px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border bg-gold text-white border-gold shadow-md";
+            } else {
+                btn.className = "px-5 py-2.5 rounded text-xs uppercase tracking-wider font-semibold transition-all duration-300 border border-nude/60 text-mid hover:border-gold hover:text-gold bg-transparent";
+            }
+        });
+
+        renderProducts();
+    }
+
+    // SEARCH & SORT ROUTINES
+    function handleSearch() {
+        searchQuery = document.getElementById('searchInput').value.trim().toLowerCase();
+        renderProducts();
+    }
+
+    function handleSort() {
+        sortOption = document.getElementById('sortSelect').value;
+        renderProducts();
+    }
+
+    // RENDER PRODUCTS GRID
+    function renderProducts() {
+        const grid = document.getElementById('productGrid');
+        grid.innerHTML = '';
+
+        // Category Filter
+        let filtered = PRODUCTS.filter(p => {
+            if (activeCategory === 'Todos') return true;
+            return p.category === activeCategory;
+        });
+
+        // Search Filter
+        if (searchQuery) {
+            filtered = filtered.filter(p => p.name.toLowerCase().includes(searchQuery));
+        }
+
+        // Sorting Option
+        if (sortOption === 'price-asc') {
+            filtered.sort((a, b) => a.price - b.price);
+        } else if (sortOption === 'price-desc') {
+            filtered.sort((a, b) => b.price - a.price);
+        }
+
+        if (filtered.length === 0) {
+            grid.innerHTML = `
+                <div class="col-span-full py-16 text-center text-mid/60 space-y-4">
+                    <i data-lucide="info" class="w-12 h-12 mx-auto stroke-1"></i>
+                    <p class="font-serif text-xl">Nenhuma semijoia encontrada.</p>
+                </div>
+            `;
+            lucide.createIcons();
+            return;
+        }
+
+        filtered.forEach(p => {
+            const card = document.createElement('div');
+            card.className = "bg-white rounded overflow-hidden shadow-sm border border-nude/30 transition-all duration-300 hover:shadow-2xl hover:border-gold/30 hover:-translate-y-1.5 flex flex-col justify-between group";
+            card.innerHTML = `
+                <div>
+                    <!-- Image Showcase -->
+                    <div class="aspect-square overflow-hidden bg-cream relative cursor-pointer" onclick="openQuickView(${p.id})">
+                        <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <span class="absolute top-3 left-3 bg-gold text-white text-[9px] uppercase tracking-widest px-2.5 py-1 font-bold rounded shadow-sm">${p.badge}</span>
+                        <button onclick="event.stopPropagation(); addToCart(${p.id})" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-gold hover:text-white transition-all flex items-center justify-center shadow text-mid border border-nude/50" aria-label="Adicionar ao carrinho">
+                            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <!-- Product Details Info -->
+                    <div class="p-5 space-y-2 cursor-pointer" onclick="openQuickView(${p.id})">
+                        <span class="text-[9px] uppercase tracking-widest text-gold font-bold">${p.category}</span>
+                        <h3 class="font-serif text-base text-dark tracking-wide font-normal truncate">${p.name}</h3>
+                        <div class="flex items-center gap-1 text-gold text-[10px]">
+                            <span>★★★★★</span>
+                            <span class="text-light text-[9px] ml-1">(4.9)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dynamic Buy Actions -->
+                <div class="p-5 pt-0">
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="font-serif text-lg text-dark font-semibold">R$ ${p.price.toFixed(2).replace('.', ',')}</span>
+                        <span class="text-xs text-light line-through">R$ ${p.oldPrice.toFixed(2).replace('.', ',')}</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="addToCart(${p.id})" class="bg-dark hover:bg-gold text-white text-[10px] uppercase tracking-widest font-semibold py-3 rounded transition-all flex items-center justify-center gap-1.5">
+                            <i data-lucide="plus" class="w-3.5 h-3.5"></i> Sacola
+                        </button>
+                        <button onclick="buyOnWhatsApp(${p.id})" class="border border-[#25D366] text-[#1a9e4b] hover:bg-[#25D366] hover:text-white text-[10px] uppercase tracking-widest font-semibold py-3 rounded transition-all flex items-center justify-center gap-1.5">
+                            <i data-lucide="phone" class="w-3.5 h-3.5"></i> Comprar
+                        </button>
+                    </div>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+
+        // Initialize lucide icons in cards
+        lucide.createIcons();
+    }
+
+    // MODAL QUICK VIEW CONTROLLER
+    function openQuickView(id) {
+        const p = PRODUCTS.find(item => item.id === id);
+        if (!p) return;
+
+        document.getElementById('qvImg').src = p.image;
+        document.getElementById('qvBadge').innerText = p.badge;
+        document.getElementById('qvCategory').innerText = p.category;
+        document.getElementById('qvName').innerText = p.name;
+        document.getElementById('qvDesc').innerText = p.desc;
+        document.getElementById('qvPrice').innerText = `R$ ${p.price.toFixed(2).replace('.', ',')}`;
+        document.getElementById('qvOldPrice').innerText = `R$ ${p.oldPrice.toFixed(2).replace('.', ',')}`;
+        
+        // Actions
+        document.getElementById('qvAddBtn').onclick = () => {
+            addToCart(p.id);
+            closeQuickView();
+        };
+        document.getElementById('qvWppBtn').onclick = () => {
+            buyOnWhatsApp(p.id);
+            closeQuickView();
+        };
+
+        const modalBg = document.getElementById('quickViewBg');
+        const modal = document.getElementById('quickViewModal');
+        
+        modalBg.classList.remove('pointer-events-none', 'opacity-0');
+        modal.classList.remove('scale-95');
+        modal.classList.add('scale-100');
+    }
+
+    function closeQuickView() {
+        const modalBg = document.getElementById('quickViewBg');
+        const modal = document.getElementById('quickViewModal');
+        
+        modalBg.classList.add('pointer-events-none', 'opacity-0');
+        modal.classList.add('scale-95');
+        modal.classList.remove('scale-100');
+    }
+
+    // FAQ COLLAPSE ACCORDION
+    function toggleFaq(id) {
+        const content = document.getElementById(`faq-content-${id}`);
+        const icon = document.getElementById(`faq-icon-${id}`);
+        
+        if (content.classList.contains('hidden')) {
+            content.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+        } else {
+            content.classList.add('hidden');
+            icon.classList.remove('rotate-180');
+        }
+    }
+
+    // MOBILE DRAWER CONTROLLER
+    function openMob() {
+        document.getElementById('mobNavBg').classList.remove('pointer-events-none', 'opacity-0');
+        document.getElementById('mobNav').classList.remove('-translate-x-full');
+    }
+
+    function closeMob() {
+        document.getElementById('mobNavBg').classList.add('pointer-events-none', 'opacity-0');
+        document.getElementById('mobNav').classList.add('-translate-x-full');
+    }
+
+    // TOAST ALERTS
+    function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.innerText = msg;
+        toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+        
+        setTimeout(() => {
+            toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        }, 3000);
+    }
+
+    // SHOPPING CART CONTROLLER
+    function openCart() {
+        document.getElementById('cartBg').classList.remove('pointer-events-none', 'opacity-0');
+        document.getElementById('cartSide').classList.remove('translate-x-full');
+    }
+
+    function closeCart() {
+        document.getElementById('cartBg').classList.add('pointer-events-none', 'opacity-0');
+        document.getElementById('cartSide').classList.add('translate-x-full');
+    }
+
+    // ADD TO CART WITH ANIMATION FEEDBACK
+    function addToCart(id) {
+        const p = PRODUCTS.find(item => item.id === id);
+        if (!p) return;
+
+        const exists = CART.find(item => item.id === id);
+        if (exists) {
+            exists.qty += 1;
+        } else {
+            CART.push({ id: p.id, name: p.name, price: p.price, image: p.image, qty: 1 });
+        }
+
+        saveCart();
+        updateCart();
+        showToast("Peça adicionada à sacola ✦");
+        
+        // Simple micro-interaction trigger for cart bubble icon
+        const bubble = document.getElementById('cartCnt');
+        bubble.classList.add('scale-125', 'bg-dark');
+        setTimeout(() => bubble.classList.remove('scale-125', 'bg-dark'), 300);
+    }
+
+    function changeQty(id, delta) {
+        const item = CART.find(i => i.id === id);
+        if (!item) return;
+
+        item.qty += delta;
+        if (item.qty <= 0) {
+            CART = CART.filter(i => i.id !== id);
+        }
+
+        saveCart();
+        updateCart();
+    }
+
+    function rmCart(id) {
+        CART = CART.filter(item => item.id !== id);
+        saveCart();
+        updateCart();
+        showToast("Peça removida da sacola");
+    }
+
+    function saveCart() {
+        localStorage.setItem('clarice_cart_v2', JSON.stringify(CART));
+    }
+
+    // UPDATE RENDERED DOM FOR CART
+    function updateCart() {
+        const cBody = document.getElementById('cartBody');
+        const cFt = document.getElementById('cartFt');
+        const cCount = document.getElementById('cartCnt');
+        
+        // Sum total counting
+        const totalItems = CART.reduce((acc, item) => acc + item.qty, 0);
+        cCount.innerText = totalItems;
+
+        if (CART.length === 0) {
+            cBody.innerHTML = `
+                <div class="flex flex-col items-center justify-center py-20 text-center text-light space-y-4">
+                    <i data-lucide="shopping-bag" class="w-16 h-16 stroke-1"></i>
+                    <p class="font-serif text-xl text-dark font-light">Sua sacola está vazia.</p>
+                    <button onclick="closeCart()" class="text-xs uppercase tracking-widest text-gold hover:text-gold-dark font-semibold">Continuar navegando</button>
+                </div>
+            `;
+            cFt.style.display = 'none';
+            lucide.createIcons();
+            return;
+        }
+
+        cFt.style.display = 'block';
+        cBody.innerHTML = '';
+
+        let subtotal = 0;
+        
+        CART.forEach(item => {
+            subtotal += (item.price * item.qty);
+            const row = document.createElement('div');
+            row.className = "flex gap-4 p-4 border border-nude/40 rounded bg-cream/30 hover:bg-cream/50 transition-colors";
+            row.innerHTML = `
+                <div class="w-16 h-16 rounded overflow-hidden flex-shrink-0 border border-nude">
+                    <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 space-y-1">
+                    <h4 class="font-serif text-sm text-dark font-medium line-clamp-1">${item.name}</h4>
+                    <p class="text-xs text-gold font-semibold">R$ ${(item.price * item.qty).toFixed(2).replace('.', ',')}</p>
+                    <div class="flex items-center justify-between pt-1">
+                        <div class="flex items-center border border-nude rounded bg-white">
+                            <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 flex items-center justify-center text-xs hover:text-gold transition-colors font-semibold">-</button>
+                            <span class="px-2 text-xs text-dark min-w-[20px] text-center font-medium">${item.qty}</span>
+                            <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 flex items-center justify-center text-xs hover:text-gold transition-colors font-semibold">+</button>
+                        </div>
+                        <button onclick="rmCart(${item.id})" class="text-[10px] uppercase text-light hover:text-red-500 font-semibold tracking-wider transition-colors flex items-center gap-1">
+                            Remover
+                        </button>
+                    </div>
+                </div>
+            `;
+            cBody.appendChild(row);
+        });
+
+        document.getElementById('cartTot').innerText = `R$ ${subtotal.toFixed(2).replace('.', ',')}`;
+        
+        // Setup icons inside dynamic elements
+        lucide.createIcons();
+    }
+
+    // CHECKOUT LOGIC & ORDER DISPATCH
+    function openCk() {
+        if (CART.length === 0) {
+            showToast("Adicione peças ao carrinho primeiro.");
+            return;
+        }
+        
+        closeCart();
+
+        // Update Summaries inside modal
+        const sumBox = document.getElementById('sumItems');
+        sumBox.innerHTML = '';
+        let total = 0;
+
+        CART.forEach(item => {
+            total += (item.price * item.qty);
+            const row = document.createElement('div');
+            row.className = "flex justify-between text-xs";
+            row.innerHTML = `
+                <span>${item.qty}x ${item.name}</span>
+                <span class="font-medium">R$ ${(item.price * item.qty).toFixed(2).replace('.', ',')}</span>
+            `;
+            sumBox.appendChild(row);
+        });
+
+        document.getElementById('sumTot').innerText = `R$ ${total.toFixed(2).replace('.', ',')}`;
+        selPay('Pix'); // Default
+
+        const ckBg = document.getElementById('ckBg');
+        const ckModal = document.getElementById('ckModal');
+
+        ckBg.classList.remove('pointer-events-none', 'opacity-0');
+        ckModal.classList.remove('scale-95');
+        ckModal.classList.add('scale-100');
+    }
+
+    function closeCk() {
+        const ckBg = document.getElementById('ckBg');
+        const ckModal = document.getElementById('ckModal');
+
+        ckBg.classList.add('pointer-events-none', 'opacity-0');
+        ckModal.classList.add('scale-95');
+        ckModal.classList.remove('scale-100');
+    }
+
+    function selPay(method) {
+        selectedPayment = method;
+        const options = ['Pix', 'Cartão', 'Boleto'];
+        options.forEach(opt => {
+            const btn = document.getElementById(`pay-${opt}`);
+            if (opt === method) {
+                btn.className = "p-3 border rounded text-center text-xs font-semibold uppercase tracking-wider bg-gold text-white border-gold shadow-sm";
+            } else {
+                btn.className = "p-3 border rounded text-center text-xs font-medium uppercase tracking-wider text-dark/80 border-nude bg-cream/50 transition-all hover:bg-cream";
+            }
+        });
+    }
+
+    // PHONE COMPONENT INPUT AUTO-MASK
+    function maskPhone(input) {
+        let val = input.value.replace(/\D/g, "");
+        if (val.length > 11) val = val.substring(0, 11);
+        
+        let masked = "";
+        if (val.length > 0) {
+            masked += "(" + val.substring(0, 2);
+            if (val.length > 2) {
+                masked += ") " + val.substring(2, 7);
+                if (val.length > 7) {
+                    masked += "-" + val.substring(7, 11);
+                }
+            }
+        }
+        input.value = masked;
+    }
+
+    // DIRECT ORDER GENERATION OVER WHATSAPP FOR QUICK BUY
+    function buyOnWhatsApp(productId) {
+        const p = PRODUCTS.find(item => item.id === productId);
+        if (!p) return;
+
+        const text = `Olá Sheila! Vi a semijoia no site e quero comprar:\n\n*${p.name}*\nReferência: Cód #${p.id}\nCategoria: ${p.category}\nValor: R$ ${p.price.toFixed(2).replace('.', ',')}\n\nGostaria de combinar a entrega e o pagamento! ✨`;
+        const url = `https://api.whatsapp.com/send?phone=5577991060117&text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+    }
+
+    // COMPLETE BASKET CHECKOUT FINALIZE VIA WHATSAPP
+    function finalize() {
+        const name = document.getElementById('ckN').value.trim();
+        const phone = document.getElementById('ckT').value.trim();
+        const address = document.getElementById('ckA').value.trim();
+
+        if (!name || !phone || !address) {
+            showToast("Por favor, preencha todos os campos!");
+            return;
+        }
+
+        // Formulate Order Text Details
+        let msg = `✨ *Novo Pedido - Clarice Semijoias* ✨\n\n`;
+        msg += `👤 *Cliente:* ${name}\n`;
+        msg += `📞 *WhatsApp:* ${phone}\n`;
+        msg += `📍 *Endereço:* ${address}\n`;
+        msg += `💳 *Pagamento Escolhido:* ${selectedPayment}\n\n`;
+        msg += `🛒 *Semijoias Escolhidas:*\n`;
+
+        let total = 0;
+        CART.forEach(item => {
+            total += (item.price * item.qty);
+            msg += `_• ${item.qty}x ${item.name} (R$ ${item.price.toFixed(2).replace('.', ',')} un.)_\n`;
+        });
+
+        msg += `\n💵 *Total Geral:* R$ ${total.toFixed(2).replace('.', ',')}\n\n`;
+        msg += `👉 Gostaria de solicitar os dados de pagamento para envio das minhas peças! ✨`;
+
+        // Redirect To Whatsapp API
+        const url = `https://api.whatsapp.com/send?phone=5577991060117&text=${encodeURIComponent(msg)}`;
+        
+        // Empty out cart cache after purchase request
+        CART = [];
+        saveCart();
+        updateCart();
+        closeCk();
+        
+        window.open(url, '_blank');
+    }
+</script>
+
+</body>
+</html>
